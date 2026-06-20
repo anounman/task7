@@ -1,0 +1,43 @@
+customer_id,name,email,age,gender,location,country,favorite_category,marketing_channel,payment_method,device_type,email_opens,email_clicks,website_visits,session_duration,cart_abandonment,coupon_usage
+CUST-10000,Customer 10000,customer10000@example.com,,female,Stuttgart,Germany,Cold & Cough,meta_ads,invoice,tablet,49,23,92,86.2,6,6
+CUST-10001,Customer 10001,customer10001@example.com,,female,Zurich,Switzerland,Cold & Cough,meta_ads,paypal,tablet,77,4,57,445.6,7,8
+CUST-10002,Customer 10002,customer10002@example.com,,female,Homburg,Germany,Skincare,meta_ads,sepa,mobile,70,29,171,587.2,3,2
+CUST-10003,Customer 10003,customer10003@example.com,,male,Hamburg,Germany,Cold & Cough,email,invoice,tablet,64,13,164,41.4,0,4
+CUST-10004,Customer 10004,customer10004@example.com,,female,Hamburg,Germany,Skincare,google_ads,invoice,desktop,0,25,147,484.5,5,4
+CUST-10005,Customer 10005,,37.0,female,Homburg,Germany,Skincare,meta_ads,paypal,mobile,0,7,135,37.2,6,4
+CUST-10006,Customer 10006,,29.0,male,Vienna,Austria,Cold & Cough,push,sepa,mobile,62,25,180,362.4,2,5
+CUST-10007,Customer 10007,,28.0,female,Hamburg,Germany,Supplements,organic,invoice,mobile,6,13,143,488.3,4,11
+CUST-10008,Customer 10008,customer10008@example.com,42.0,female,Zurich,Switzerland,Supplements,email,invoice,tablet,68,21,146,247.6,4,5
+CUST-10009,Customer 10009,customer10009@example.com,67.0,female,Stuttgart,Germany,Oral Care,email,credit_card,mobile,5,16,3,282.9,7,7
+CUST-10010,Customer 10010,customer10010@example.com,240.0,female,Cologne,Germany,Supplements,organic,sepa,mobile,78,8,69,156.4,7,6
+CUST-10011,Customer 10011,customer10011@example.com,18.0,male,Munich,Germany,Oral Care,meta_ads,credit_card,desktop,47,0,59,160.0,2,3
+CUST-10012,Customer 10012,customer10012@example.com,49.0,female,Hamburg,Germany,Herbal Wellness,email,invoice,desktop,46,23,126,296.2,3,11
+CUST-10013,Customer 10013,customer10013@example.com,36.0,male,Stuttgart,Germany,Oral Care,google_ads,paypal,mobile,63,5,112,79.1,3,7
+CUST-10014,Customer 10014,customer10014@example.com,40.0,male,Frankfurt,Germany,Supplements,email,credit_card,tablet,59,3,58,162.7,0,6
+CUST-10015,Customer 10015,customer10015@example.com,59.0,female,Homburg,Germany,Oral Care,meta_ads,credit_card,mobile,4,19,76,55.1,7,8
+CUST-10016,Customer 10016,customer10016@example.com,40.0,female,Stuttgart,Germany,Oral Care,sms,paypal,mobile,23,3,82,20.7,6,1
+CUST-10017,Customer 10017,customer10017@example.com,53.0,female,Cologne,Germany,Skincare,sms,invoice,desktop,62,15,52,207.0,4,2
+CUST-10018,Customer 10018,customer10018@example.com,64.0,female,Frankfurt,Germany,Cold & Cough,google_ads,paypal,tablet,38,1,98,432.7,3,2
+CUST-10019,Customer 10019,customer10019@example.com,47.0,female,Berlin,Germany,Oral Care,email,credit_card,mobile,0,24,6,84.2,5,7
+CUST-10020,Customer 10020,customer10020@example.com,29.0,female,Homburg,Germany,Supplements,google_ads,sepa,mobile,22,25,106,114.4,4,10
+CUST-10021,Customer 10021,customer10021@example.com,39.0,male,Zurich,Switzerland,Oral Care,sms,invoice,desktop,36,27,196,229.7,5,9
+CUST-10022,Customer 10022,customer10022@example.com,50.0,female,Cologne,Germany,Cold & Cough,sms,credit_card,mobile,50,9,164,37.3,0,8
+CUST-10023,Customer 10023,customer10023@example.com,26.0,female,Hamburg,Germany,Cold & Cough,email,sepa,desktop,56,24,63,536.2,1,7
+CUST-10024,Customer 10024,customer10024@example.com,28.0,female,Zurich,Switzerland,Skincare,email,credit_card,mobile,9,29,52,29.6,0,6
+CUST-10025,Customer 10025,customer10025@example.com,47.0,female,Stuttgart,Germany,Oral Care,email,credit_card,mobile,70,4,124,178.4,5,0
+CUST-10026,Customer 10026,customer10026@example.com,49.0,female,Berlin,Germany,Oral Care,organic,sepa,mobile,4,17,31,526.9,1,10
+CUST-10027,Customer 10027,customer10027@example.com,48.0,female,Munich,Germany,Skincare,meta_ads,sepa,desktop,54,22,113,459.9,5,11
+CUST-10028,Customer 10028,customer10028@example.com,41.0,female,Stuttgart,Germany,Supplements,email,sepa,mobile,34,12,187,536.0,0,7
+CUST-10029,Customer 10029,customer10029@example.com,28.0,male,Hamburg,Germany,Supplements,email,paypal,mobile,14,27,171,549.3,1,2
+CUST-10030,Customer 10030,customer10030@example.com,44.0,female,Frankfurt,Germany,Cold & Cough,meta_ads,paypal,mobile,7,22,130,474.1,5,11
+CUST-10031,Customer 10031,customer10031@example.com,33.0,female,Vienna,Austria,Cold & Cough,organic,sepa,mobile,63,0,40,451.3,3,0
+CUST-10032,Customer 10032,customer10032@example.com,68.0,other,Stuttgart,Germany,Oral Care,organic,sepa,mobile,50,9,69,357.0,4,4
+CUST-10033,Customer 10033,customer10033@example.com,37.0,female,Hamburg,Germany,Supplements,organic,credit_card,mobile,15,10,78,96.0,2,1
+CUST-10034,Customer 10034,customer10034@example.com,53.0,male,Homburg,Germany,Oral Care,google_ads,credit_card,mobile,37,22,116,181.3,7,5
+CUST-10035,Customer 10035,customer10035@example.com,35.0,female,Berlin,Germany,Supplements,meta_ads,paypal,mobile,20,0,96,576.4,1,7
+CUST-10036,Customer 10036,customer10036@example.com,43.0,female,Frankfurt,Germany,Skincare,email,paypal,desktop,24,26,154,591.0,7,7
+CUST-10037,Customer 10037,customer10037@example.com,48.0,male,Stuttgart,Germany,Supplements,email,sepa,mobile,24,12,19,510.6,5,7
+CUST-10038,Customer 10038,customer10038@example.com,44.0,female,Cologne,Germany,Skincare,push,credit_card,desktop,29,17,104,191.7,5,10
+CUST-10039,Customer 10039,customer10039@example.com,41.0,female,Hamburg,Germany,Skincare,google_ads,credit_card,tablet,16,12,24,539.8,5,1
+CUST-10000,Customer 10000,customer10000@example.com,,female,Stuttgart,Germany,Cold & Cough,meta_ads,invoice,tablet,49,23,92,86.2,6,6
+CUST-10001,Customer 10001,customer10001@example.com,,female,Zurich,Switzerland,Cold & Cough,meta_ads,paypal,tablet,77,4,57,445.6,7,8

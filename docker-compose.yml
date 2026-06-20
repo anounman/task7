@@ -1,0 +1,37 @@
+# One-command local stack: FastAPI backend + Next.js agent console.
+# Stateless: in-memory SQLite, nothing on disk. Set DATABASE_URL to a free
+# Postgres (Neon/Supabase) if you need data to persist beyond the container.
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: ci_backend
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-2.5-flash}
+      - SECRET_KEY=${SECRET_KEY:-change-me-in-production}
+      - DATABASE_URL=${DATABASE_URL:-sqlite://}
+      - CORS_ORIGINS=${CORS_ORIGINS:-http://localhost:3007}
+      - SEED_ON_STARTUP=${SEED_ON_STARTUP:-true}
+      - PORT=8007
+    ports:
+      - "8007:8007"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8007/api/run}
+    container_name: ci_frontend
+    environment:
+      - NEXT_PUBLIC_API_URL=${NEXT_PUBLIC_API_URL:-http://localhost:8007/api/run}
+      - PORT=3007
+    ports:
+      - "3007:3007"
+    depends_on:
+      - backend
+    restart: unless-stopped

@@ -1,0 +1,7 @@
+campaign_id,name,channel,segment,product_focus,status,budget,start_date,end_date
+1,Campaign 1 - VIP Customers,email,VIP Customers,Cold & Cough,completed,3996.89,2025-06-26,2025-07-10
+2,Campaign 2 - At Risk,meta_ads,At Risk,Herbal Wellness,completed,2212.93,2025-05-07,2025-05-21
+3,Campaign 3 - Beauty Buyers,sms,Beauty Buyers,Supplements,completed,4519.65,2025-07-24,2025-08-07
+4,Campaign 4 - Health Product Enthusiasts,sms,Health Product Enthusiasts,Oral Care,completed,2755.76,2025-10-25,2025-11-08
+5,Campaign 5 - VIP Customers,google_ads,VIP Customers,Supplements,completed,3669.85,2026-01-16,2026-01-30
+6,Campaign 6 - At Risk,sms,At Risk,Skincare,completed,1421.35,2025-07-18,2025-08-01

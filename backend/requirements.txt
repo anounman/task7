@@ -1,0 +1,51 @@
+# ---- Web framework ----
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic[email]==2.10.4
+pydantic-settings==2.7.1
+email-validator==2.2.0
+
+# ---- Database ----
+SQLAlchemy==2.0.36
+# DB is in-memory SQLite (stdlib). For Postgres, add: psycopg2-binary==2.9.10
+
+# ---- Security ----
+python-jose[cryptography]==3.3.0
+bcrypt==4.2.1
+cryptography==44.0.0
+slowapi==0.1.9
+
+# ---- Logging ----
+structlog==24.4.0
+
+# ---- Data / ML (all free) ----
+pandas==2.2.3
+numpy==2.1.3
+scikit-learn==1.6.0
+scipy==1.14.1
+joblib==1.4.2
+xgboost==2.1.3
+lightgbm==4.5.0
+mlxtend==0.23.3
+shap==0.46.0
+prophet==1.1.6
+openpyxl==3.1.5
+
+# ---- LLM (Gemini only, via LangChain) ----
+langchain==0.3.13
+langchain-core==0.3.28
+langgraph==0.2.60
+langchain-google-genai==2.0.7
+
+# ---- Reports ----
+reportlab==4.2.5
+python-pptx==1.0.2
+
+# ---- HTTP (REST/CRM/ERP adapters + tests) ----
+httpx==0.28.1
+
+# ---- Testing / load ----
+pytest==8.3.4
+pytest-asyncio==0.25.0
+locust==2.32.5

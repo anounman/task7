@@ -1,0 +1,10 @@
+**/__pycache__
+**/*.pyc
+backend/.venv
+backend/app.db
+backend/models_store/*.joblib
+backend/generated_reports
+frontend/node_modules
+frontend/.next
+**/.env
+**/.git
